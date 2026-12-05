@@ -1656,6 +1656,25 @@
    "intro_email": null
   },
   {
+   "name": "WISSAME SAKER",
+   "school": "",
+   "score": null,
+   "confidence": "—",
+   "rubric": null,
+   "rec": "New",
+   "recKey": "new",
+   "roles": [
+    "Full Stack Engineer"
+   ],
+   "categories": [],
+   "note": "New application — not yet reviewed.",
+   "email": "zxg6m5ycv9@topapply.co",
+   "linkedin": "https://linkedin.com/in/wissame-saker-628269320",
+   "about": "As a Software Engineer with experience building AI-driven applications and web platforms, I'm excited about the opportunity to contribute to your team as your next Full Stack Developer. At Outy, I developed a chatbot that allowed users to search 51 events across 19 UK cities, combining TF-IDF text matching with dialogue rules to correctly identify user intent in 81.3% of test cases. Previously, at the University of Nottingham, I contributed to a Python library for collaborative sensing algorithms, developing messaging components and writing pytest unit tests for the PerfectNetwork implementation. My focus has always been on building robust systems, connecting data to decisions, and optimizing for user experience. I am a proactive problem-solver who thrives in collaborative environments. I am a pragmatic developer who ships impactful features. I'd be glad to discuss how my experience in AI integration and full-stack development could help your company deliver innovative solutions. Thank you for your time and consideration. Warm regards, Wissame Saker\n",
+   "summary": "Resume Evaluation Summary\n\n**Career Stage:** University student\n\n**Estimated Experience:** ~2 years\n\n**Skills:** Python, Java, SQL, JavaScript, React, TypeScript, AI/ML (NumPy, Pandas, OpenCV), software engineering, web development, Figma, Git, Agile, English/French/Arabic\n\n**Agency:** Demonstrates strong initiative by founding and designing a student planning app, leading technical projects, and independently driving outcomes in academic and extracurricular settings.\n\n**Experience:** Solid technical foundation with multiple AI, web, and software engineering projects; relevant leadership roles in student societies; practical exposure to customer-facing and operational roles.\n\n**Entrepreneurship:** Clear entrepreneurial signals through founding a web app, leading product design, preparing for beta launch, and contributing to branding and operations in a family business.\n\n**Leadership:** Vice President and committee roles in large student societies; team administrator for group projects; led planning and coordination for events and technical deliverables.\n\n**Teamwork:** Extensive collaboration in group projects, society committees, and cross-functional coordination with international partners; experience in both technical and non-technical teams.\n\n**Overall Summary:** Wissame Saker is a technically strong university student with a robust portfolio of AI, web, and software projects, complemented by leadership roles in student societies and entrepreneurial ventures. She shows high agency, ownership, and the ability to drive projects from concept to execution. Her teamwork and communication skills are evidenced by cross-functional collaborations and committee work. Overall, strong initiative and technical depth with emerging leadership skills.\n\n**Fit for Fast-Moving Startup Teams:** High\n\n**Where she fits:** Early-stage technical or product roles where initiative, rapid learning, and cross-functional collaboration are valued; ideal for startups needing builders who can own projects end-to-end.\n\n**Where she is weak:** Limited full-time professional experience and exposure to large-scale production systems; leadership experience is primarily in academic and extracurricular contexts rather than industry.",
+   "intro_email": null
+  },
+  {
    "name": "Francesca Friedman",
    "school": "",
    "score": null,
@@ -2404,7 +2423,7 @@
   "Strategic Projects Intern": 6,
   "Operations Intern": 7,
   "Computer Vision Engineer": 3,
-  "Full Stack Engineer": 3,
+  "Full Stack Engineer": 4,
   "Product Owner - Autonomy Systems": 2,
   "Product Manager - Autonomy Systems": 3,
   "Talent Intern – Recruiting & Administrative Support": 2
@@ -2446,7 +2465,7 @@
    "seniority": "Mid"
   },
   "Full Stack Engineer": {
-   "count": 3,
+   "count": 4,
    "jd": "# Full Stack Engineer - Scalable Web & AI Systems\n**Location:** San Francisco, CA - Onsite (Flexible)\n**Team:** USAvionix\n**Type:** Full-time\n\nWe’re building a new generation of autonomous ISR aircraft capable of sensing, deciding, and acting in milliseconds, without relying on the cloud.\n\nWe’re looking for a Full Stack Engineer to help design and scale the web and backend systems powering our AI and autonomy platforms. You’ll build the real-time infrastructure that connects aircraft, AI agents, and mission control, with performance and reliability at the core.\n\n### **What you’ll do**\n- Build full-stack applications using Next.js, React, Node.js, and TypeScript.\n- Design scalable data models and APIs using MongoDB, PostgreSQL, and Redis.\n- Develop distributed workflows that manage multiple AI agents in real time.\n- Integrate internal tools and real-time telemetry pipelines.\n- Collaborate with autonomy, AI, and hardware teams to ensure seamless system interaction.\n\n### **What we’re looking for**\n- Strong background in Next.js, React, Node.js, and TypeScript.\n- Experience with MongoDB, PostgreSQL, and distributed systems.\n- Understanding of scalable architectures, caching, and data replication.\n- Familiarity with AI-assisted development tools (Cursor, Copilot).\n- Independent engineer comfortable operating in a high-autonomy environment.\n\n## **Why USAVX**\nUSAvionix builds autonomous systems that act faster and smarter than the threat. In this role, you’ll own one of our core technologies - shaping how autonomy is coordinated, deployed, and trusted in the field.\n",
    "seniority": "Mid"
   },
@@ -2466,5 +2485,5 @@
    "seniority": "Entry"
   }
  },
- "new_count": 56
+ "new_count": 57
 }
