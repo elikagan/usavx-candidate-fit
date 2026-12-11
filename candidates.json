@@ -2058,6 +2058,25 @@
    "intro_email": null
   },
   {
+   "name": "Brian Stock",
+   "school": "",
+   "score": null,
+   "confidence": "—",
+   "rubric": null,
+   "rec": "New",
+   "recKey": "new",
+   "roles": [
+    "Aerospace Mechanical Engineer"
+   ],
+   "categories": [],
+   "note": "New application — not yet reviewed.",
+   "email": "brianstock2001@gmail.com",
+   "linkedin": "https://www.linkedin.com/in/brianstock01/",
+   "about": "I am a Mechanical and Aerospace Engineering graduate from the University of Florida with industry experience as an Airframe Analysis Engineer at Archer Aviation. I was recently laid off due to restructuring following the Wisk acquisition.\n\nDespite being early in my career, I independently owned the end-to-end structural analysis of complete aircraft commodities, including door assemblies and all 12 propulsion booms. My experience includes metallic and composite structures, FEA, MRB, certification support, engineering automation, and collaboration with design and test engineers. I am open to both structural analysis and mechanical design responsibilities.\n\nI am based in San Jose, CA, and currently on STEM OPT, valid through June 15, 2028. I do not require immediate visa sponsorship but require employer participation in E-Verify and completion of Form I-983.\n",
+   "summary": "Resume Evaluation Summary\n\n**Career Stage:** Early-career engineer\n\n**Estimated Experience:** ~2 years (plus substantial project and internship experience)\n\n**Skills:** Structural analysis (FEA, metallic/composite), FEMAP, NX Nastran, SOLIDWORKS, MATLAB, Python, C++, API/VBA automation, technical reporting, project-based teamwork\n\n**Agency:** Demonstrates strong initiative by owning critical stress analysis, building automation tools, and proposing engineering solutions.\n\n**Experience:** Deep technical experience in airframe analysis, manufacturing support, and engineering projects; hands-on in both industry and academic settings.\n\n**Entrepreneurship:** Evidence of ownership and risk-taking through national competition wins, media-featured projects, and workflow automation.\n\n**Leadership:** Led national competition teams, authored technical reports, and served as a teaching assistant for large classes; emerging leadership in technical and academic contexts.\n\n**Teamwork:** Extensive collaboration with engineers, cross-functional teams, and as a teaching assistant supporting 150+ students.\n\n**Overall Summary:** Brian Stock is an early-career engineer with a dual degree in mechanical and aerospace engineering, strong academic performance, and hands-on experience in both industry and academic projects. He shows clear initiative, technical depth, and a track record of building tools and processes that drive efficiency. Leadership is emerging, with evidence from competitions, teaching, and technical authorship. Teamwork and collaboration are well demonstrated across multiple settings. Overall, strong initiative and technical depth with emerging leadership skills.\n\n**Fit for Fast-Moving Startup Teams:** High\n\n**Where she fits:** Technical roles requiring ownership, rapid problem-solving, and cross-functional collaboration in engineering-driven environments.\n\n**Where she is weak:** Limited long-term leadership or management experience; entrepreneurial exposure is mostly academic or early-stage.",
+   "intro_email": null
+  },
+  {
    "name": "Cody Rudman",
    "school": "",
    "score": null,
@@ -2417,7 +2436,7 @@
  },
  "roles": {
   "Mechanical Engineering Intern – Prototyping & Test Systems": 23,
-  "Aerospace Mechanical Engineer": 22,
+  "Aerospace Mechanical Engineer": 23,
   "Hardware / Embedded Systems Intern – AI Test & Integration": 11,
   "AI Engineer": 3,
   "Strategic Projects Intern": 6,
@@ -2435,7 +2454,7 @@
    "seniority": "Entry"
   },
   "Aerospace Mechanical Engineer": {
-   "count": 22,
+   "count": 23,
    "jd": "## Aerospace Mechanical Engineer – Airframe & Prototyping\n**Location:** San Francisco, CA – Onsite or Hybrid\n **Team:** Airframe & Mechanical Systems\n### About Us\nUSAvionix is building autonomous aircraft that actually operate in the real world. Our Delta platform moves through rapid prototype cycles, starting with electrically powered, ducted-fan aircraft. This work matters beyond a demo. It matters in mission contexts.\n### About The Role\nWe’re looking for an early-career Aerospace Mechanical Engineer to help design, build, test, and iterate airframes and mechanical subsystems.\n You don’t need prior aircraft experience. What we value most is **strong fundamentals, CAD ability, curiosity, and the drive to turn ideas into hardware that flies**.\nThis role is hands-on. You’ll be involved in CAD, prototyping, test setups, and flight support.\n### What You’ll Do\n- Design and iterate mechanical and airframe components for electrically powered autonomous aircraft\n- Create and maintain CAD models and assemblies\n- Build prototypes with 3D printing, composites, and basic machining\n- Support ground testing and flight test preparation\n- Build test rigs, fixtures, and simple tooling\n- Analyze test results and failures and apply learnings to next iterations\n- Collaborate with autonomy, avionics, and systems engineers\n### What You Should Have\n- Degree in Mechanical Engineering, Aerospace Engineering, or equivalent hands-on experience\n- Strong mechanical fundamentals and problem solving\n- Experience or comfort with CAD (SolidWorks, Fusion 360, or similar)\n- Passion for building and testing real hardware\n- Ability to learn airframe and flight concepts quickly\n- A bias toward action in a fast prototype environment\nYou don’t need previous aircraft or airframe experience. If you can learn fast and ship parts that work, you’ll thrive here.\n### Nice to Have\n- UAV, RC, aerospace, or flight project experience\n- Experience with 3D printing, composites, CNC\n- Exposure to structural analysis or basic FEA\n- Test rig or flight test support experience\n### Who You Are\nYou are a doer. You turn CAD into parts. You learn by building and testing. You are not afraid of failure, you learn from it. You want to grow into bigger technical ownership over time.\n### Why You’ll Love Working Here\n- Meaningful ownership early in your career\n- Tight loop from CAD to prototype to flight\n- Small, focused team with direct impact\n- Opportunity to work across mechanical systems, structures, and flight test\n\n",
    "seniority": "Mid"
   },
@@ -2485,5 +2504,5 @@
    "seniority": "Entry"
   }
  },
- "new_count": 57
+ "new_count": 58
 }
