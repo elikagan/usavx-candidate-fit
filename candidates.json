@@ -2210,6 +2210,25 @@
    "intro_email": null
   },
   {
+   "name": "Alexander G. Willis",
+   "school": "",
+   "score": null,
+   "confidence": "—",
+   "rubric": null,
+   "rec": "New",
+   "recKey": "new",
+   "roles": [
+    "Aerospace Mechanical Engineer"
+   ],
+   "categories": [],
+   "note": "New application — not yet reviewed.",
+   "email": "alexander.willis02@gmail.com",
+   "linkedin": "https://www.linkedin.com/in/alex-willis-b4b2b5172",
+   "about": "Phone: (240) 997-8155. Currently based in Provo, UT; willing to relocate to San Francisco. B.S. Mechanical Engineering, Brigham Young University, graduating 04/22/2027; GPA 3.58. Available to start 05/20/2027. U.S. citizen. Website/portfolio: https://alexwillis02.github.io/Personal\\_Website/\n",
+   "summary": "Resume Evaluation Summary\n\n**Career Stage:** University student\n\n**Estimated Experience:** ~3–4 years\n\n**Skills:** Mechanical engineering, UAV/drone systems, CAD (SolidWorks, Onshape, Creo), FEA (ANSYS), rapid prototyping, battery systems, Python, C/C++, manufacturing, technical instruction, Spanish fluency\n\n**Agency:** Consistently demonstrates strong initiative by owning hardware design and DFM, leading onshoring and battery pack development, and independently managing projects and schedules.\n\n**Experience:** Deep hands-on technical experience in UAVs, battery systems, and mechanical design, with relevant internships and capstone projects showing practical engineering depth.\n\n**Entrepreneurship:** Clear evidence of ownership and risk-taking through leading design from concept to production, developing personal drone projects, and mentoring others.\n\n**Leadership:** Led onshoring efforts, served as head battery builder, taught and mentored students, and managed independent schedules during a two-year mission.\n\n**Teamwork:** Collaborates cross-functionally on capstone and coursework teams, has experience teaching and mentoring youth, and leverages professional Spanish fluency for cross-cultural work.\n\n**Overall Summary:** Alexander is a technically strong university student with significant hands-on experience in UAVs, mechanical design, and battery systems. He takes initiative, drives projects from concept to production, and demonstrates both leadership and teamwork through mentoring and cross-functional collaboration. His entrepreneurial mindset is evident in both professional and personal projects. Overall, strong initiative and technical depth with emerging leadership skills.\n\n**Fit for Fast-Moving Startup Teams:** High\n\n**Where she fits:** Early-stage technical roles requiring hands-on engineering, rapid prototyping, and ownership of hardware or systems projects.\n\n**Where she is weak:** Limited full-time industry experience and exposure to large-scale product launches; leadership experience is still developing at the organizational level.",
+   "intro_email": null
+  },
+  {
    "name": "Ethan Descamps",
    "school": "",
    "score": null,
@@ -2455,7 +2474,7 @@
  },
  "roles": {
   "Mechanical Engineering Intern – Prototyping & Test Systems": 23,
-  "Aerospace Mechanical Engineer": 23,
+  "Aerospace Mechanical Engineer": 24,
   "Hardware / Embedded Systems Intern – AI Test & Integration": 11,
   "AI Engineer": 3,
   "Strategic Projects Intern": 6,
@@ -2473,7 +2492,7 @@
    "seniority": "Entry"
   },
   "Aerospace Mechanical Engineer": {
-   "count": 23,
+   "count": 24,
    "jd": "## Aerospace Mechanical Engineer – Airframe & Prototyping\n**Location:** San Francisco, CA – Onsite or Hybrid\n **Team:** Airframe & Mechanical Systems\n### About Us\nUSAvionix is building autonomous aircraft that actually operate in the real world. Our Delta platform moves through rapid prototype cycles, starting with electrically powered, ducted-fan aircraft. This work matters beyond a demo. It matters in mission contexts.\n### About The Role\nWe’re looking for an early-career Aerospace Mechanical Engineer to help design, build, test, and iterate airframes and mechanical subsystems.\n You don’t need prior aircraft experience. What we value most is **strong fundamentals, CAD ability, curiosity, and the drive to turn ideas into hardware that flies**.\nThis role is hands-on. You’ll be involved in CAD, prototyping, test setups, and flight support.\n### What You’ll Do\n- Design and iterate mechanical and airframe components for electrically powered autonomous aircraft\n- Create and maintain CAD models and assemblies\n- Build prototypes with 3D printing, composites, and basic machining\n- Support ground testing and flight test preparation\n- Build test rigs, fixtures, and simple tooling\n- Analyze test results and failures and apply learnings to next iterations\n- Collaborate with autonomy, avionics, and systems engineers\n### What You Should Have\n- Degree in Mechanical Engineering, Aerospace Engineering, or equivalent hands-on experience\n- Strong mechanical fundamentals and problem solving\n- Experience or comfort with CAD (SolidWorks, Fusion 360, or similar)\n- Passion for building and testing real hardware\n- Ability to learn airframe and flight concepts quickly\n- A bias toward action in a fast prototype environment\nYou don’t need previous aircraft or airframe experience. If you can learn fast and ship parts that work, you’ll thrive here.\n### Nice to Have\n- UAV, RC, aerospace, or flight project experience\n- Experience with 3D printing, composites, CNC\n- Exposure to structural analysis or basic FEA\n- Test rig or flight test support experience\n### Who You Are\nYou are a doer. You turn CAD into parts. You learn by building and testing. You are not afraid of failure, you learn from it. You want to grow into bigger technical ownership over time.\n### Why You’ll Love Working Here\n- Meaningful ownership early in your career\n- Tight loop from CAD to prototype to flight\n- Small, focused team with direct impact\n- Opportunity to work across mechanical systems, structures, and flight test\n\n",
    "seniority": "Mid"
   },
@@ -2523,5 +2542,5 @@
    "seniority": "Entry"
   }
  },
- "new_count": 59
+ "new_count": 60
 }
