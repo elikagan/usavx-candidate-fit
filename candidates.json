@@ -1943,6 +1943,25 @@
    "intro_email": null
   },
   {
+   "name": "Maitrey Sharma",
+   "school": "",
+   "score": null,
+   "confidence": "—",
+   "rubric": null,
+   "rec": "New",
+   "recKey": "new",
+   "roles": [
+    "Mechanical Engineering Intern – Prototyping & Test Systems"
+   ],
+   "categories": [],
+   "note": "New application — not yet reviewed.",
+   "email": "maitrey715@gmail.com",
+   "linkedin": "https://www.linkedin.com/in/maitrey-sharma-552699450/",
+   "about": "",
+   "summary": "Resume Evaluation Summary\n\n**Career Stage:** University student in robotics engineering\n\n**Estimated Experience:** ~3.5 years of part-time coaching; less than 1 year of documented engineering projects\n\n**Skills:** CAD, CFD, fabrication, mechanical testing, Python\n\n**Agency:** Fabricated replacement brackets to restore a stalled robotic carriage and improved drawing accuracy through testing.\n\n**Experience:** Hands-on exposure to aerodynamics, robotics assembly and experimental testing; no professional engineering role documented.\n\n**Entrepreneurship:** Secured 100+ enrollments through direct follow-up; no venture creation documented.\n\n**Leadership:** Led 300+ coaching sessions and trained 15+ coaches, reportedly reducing ramp-up time by 25%.\n\n**Teamwork:** Co-developed a rocket-team blueprint and documented assembly details for teammates.\n\n**Overall Summary:** A robotics student with practical project experience and substantial coaching responsibility. The resume shows hands-on troubleshooting, measured iteration and customer follow-up. Overall, strong initiative and people leadership with emerging technical depth.\n\n**Fit for Fast-Moving Startup Teams:** Moderate\n\n**Where she fits:** Junior prototyping, hardware testing or customer-facing operations with mentorship.\n\n**Where she is weak:** Limited engineering tenure and no documented ownership of a shipped product or venture.",
+   "intro_email": null
+  },
+  {
    "name": "Ishaan Dixit",
    "school": "",
    "score": null,
@@ -2473,7 +2492,7 @@
   ]
  },
  "roles": {
-  "Mechanical Engineering Intern – Prototyping & Test Systems": 23,
+  "Mechanical Engineering Intern – Prototyping & Test Systems": 24,
   "Aerospace Mechanical Engineer": 24,
   "Hardware / Embedded Systems Intern – AI Test & Integration": 11,
   "AI Engineer": 3,
@@ -2487,7 +2506,7 @@
  },
  "role_info": {
   "Mechanical Engineering Intern – Prototyping & Test Systems": {
-   "count": 23,
+   "count": 24,
    "jd": "### Mechanical Engineering Intern – Prototyping & Test Systems\n**Location:** San Francisco, CA – Onsite or Hybrid\n **Team:** Airframe & Mechanical Systems\n### About Us\nUSAvionix is building autonomous aircraft designed to operate in real-world missions. Our Delta platform moves quickly through prototype cycles, combining autonomy, compute, and flight hardware. This work is hands-on, fast-moving, and focused on building systems that actually fly.\n### About The Role\nWe’re looking for a Mechanical Engineering Intern to support prototyping, test setups, and mechanical integration across the Delta platform.\nThis is a hands-on role. You will design, build, assemble, and iterate physical hardware used for testing and early flight development. You’ll work closely with engineers across autonomy, hardware, and avionics teams, helping turn concepts into real, testable systems.\nThis role is ideal for someone who learns by building and wants real exposure to aerospace-adjacent hardware development.\n### What You’ll Do\n- Design and build mechanical test rigs and fixtures\n- Create CAD models and assemblies for prototype hardware\n- Assemble and integrate mechanical components and housings\n- Support ground testing and test setup preparation\n- Iterate designs based on test results and feedback\n- Help keep prototype hardware organized, accessible, and testable\n### What You Should Have\n- Currently pursuing or recently completed a degree in Mechanical Engineering, Aerospace Engineering, or similar\n- Comfort with CAD tools such as SolidWorks or Fusion 360\n- Interest in hands-on prototyping and physical systems\n- Willingness to assemble, disassemble, and iterate hardware\n- Curiosity and a bias toward action\n### Nice to Have\n- Experience with 3D printing, light machining, or composites\n- Experience building mechanical fixtures or test setups\n- UAV, robotics, or hardware project experience\n### Who You Are\nYou like building real things. You care about how parts fit together and how systems are tested. You’re not afraid to get your hands dirty, learn quickly, and improve designs through iteration.\n### Why You’ll Love Working Here\n- Real ownership as an intern\n- Direct exposure to flight hardware and testing\n- Tight feedback loop from CAD to physical systems\n- Small team with meaningful impact\n\n",
    "seniority": "Entry"
   },
@@ -2542,5 +2561,5 @@
    "seniority": "Entry"
   }
  },
- "new_count": 60
+ "new_count": 61
 }
