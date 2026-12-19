@@ -1675,6 +1675,26 @@
    "intro_email": null
   },
   {
+   "name": "Chirag Biswas",
+   "school": "",
+   "score": null,
+   "confidence": "—",
+   "rubric": null,
+   "rec": "New",
+   "recKey": "new",
+   "roles": [
+    "AI Engineer",
+    "Full Stack Engineer"
+   ],
+   "categories": [],
+   "note": "New application — not yet reviewed.",
+   "email": "cbiswas1221@gmail.com",
+   "linkedin": "www.linkedin.com/in/chirag-biswas",
+   "about": "",
+   "summary": "**Resume Evaluation Summary**\n\n**Career Stage:** University student, BS expected May 2027.\n\n**Estimated Experience:** ~2 years of overlapping internships and teaching.\n\n**Skills:** C++, Python, CUDA, GPU computing, compiler optimization, distributed systems, quantitative research and machine learning.\n\n**Agency:** Built a neural network library from scratch and delivered measurable performance improvements during internships.\n\n**Experience:** Strong technical depth in GPU simulation, compiler tooling and quantitative backtesting.\n\n**Entrepreneurship:** Created independent technical projects; no evidence of commercial ventures or business ownership.\n\n**Leadership:** Led weekly recitations for 40 students; people management and project leadership are not evidenced.\n\n**Teamwork:** Teaching and office hours demonstrate communication skills; cross-functional collaboration is not detailed.\n\n**Overall Summary:** Chirag is a Duke undergraduate with substantial systems and quantitative engineering experience. Internship results include a 20–30x GPU simulation speedup and a 50% reduction in compile latency. Teaching adds evidence of communication, though commercial ownership and team leadership remain unproven. Overall, strong initiative and technical depth with emerging leadership skills.\n\n**Fit for Fast-Moving Startup Teams:** High\n\n**Where she fits** Technical contributor on performance-critical infrastructure, GPU computing or quantitative products.\n\n**Where she is weak** Limited evidence of production ownership, commercial execution or team management.",
+   "intro_email": null
+  },
+  {
    "name": "Francesca Friedman",
    "school": "",
    "score": null,
@@ -2514,11 +2534,11 @@
   "Mechanical Engineering Intern – Prototyping & Test Systems": 24,
   "Aerospace Mechanical Engineer": 24,
   "Hardware / Embedded Systems Intern – AI Test & Integration": 12,
-  "AI Engineer": 3,
+  "AI Engineer": 4,
   "Strategic Projects Intern": 6,
   "Operations Intern": 8,
   "Computer Vision Engineer": 3,
-  "Full Stack Engineer": 4,
+  "Full Stack Engineer": 5,
   "Product Owner - Autonomy Systems": 2,
   "Product Manager - Autonomy Systems": 3,
   "Talent Intern – Recruiting & Administrative Support": 2
@@ -2540,7 +2560,7 @@
    "seniority": "Entry"
   },
   "AI Engineer": {
-   "count": 3,
+   "count": 4,
    "jd": "# AI Engineer - Edge Autonomy (LLM Focus)\n**Location:** San Francisco, CA - Onsite (Flexible)\n**Team:** USAvionix\n**Type:** Full-time\n\nWe’re building a new generation of autonomous ISR aircraft capable of sensing, deciding, and acting in milliseconds, without relying on the cloud.\nYour work will power the onboard AI agents that fly, detect, and coordinate missions in real time.\n\n## What you’ll do\n- Build and fine-tune LLM systems that power onboard decision-making for autonomous aircraft.\n- Design agentic workflows that coordinate three core AI agents onboard:\n    - Operator Agent – mission brain, planning and arbitration\n    - Pilot Agent – real-time flight and camera control\n    - Intel Agent – perception and verification\n- Develop low-latency communication protocols between these agents to ensure reliable, deterministic behavior during flight.\n- Build prompt orchestration and retrieval pipelines for situational awareness and mission control.\n- Deploy optimized models on embedded hardware that handle variable telemetry in real time.\n## What we’re looking for\n- Strong background in Python, PyTorch, and modern LLM frameworks (e.g., Hugging Face, vLLM, llama.cpp).\n- Experience with fine-tuning, RAG, embeddings, or custom model adapters.\n- Comfort building from research ideas to production-ready code.\n- Experience working with real-time or mission-critical systems.\n- Strong understanding of edge inference (quantization, optimization, GPU/CPU/NPU).\n## Nice to have\n- Familiarity with small language models (1–3B), grammar-constrained decoding, or state-space models.\n- PX4/ArduPilot/MAVLink or drone systems.\n- Vision systems (OCR, lightweight detectors) or real-time telemetry handling.\n- Experience with 3D simulation (Three.js, Cesium, or similar).\n\nThese agents don’t live in the cloud, they fly onboard, coordinating in real time to search, verify, and adapt.\n\n## **Why USAVX**\nUSAvionix builds autonomous systems that act faster and smarter than the threat. In this role, you’ll own one of our core technologies - shaping how autonomy is coordinated, deployed, and trusted in the field.\n\n\n\n",
    "seniority": "Senior"
   },
@@ -2560,7 +2580,7 @@
    "seniority": "Mid"
   },
   "Full Stack Engineer": {
-   "count": 4,
+   "count": 5,
    "jd": "# Full Stack Engineer - Scalable Web & AI Systems\n**Location:** San Francisco, CA - Onsite (Flexible)\n**Team:** USAvionix\n**Type:** Full-time\n\nWe’re building a new generation of autonomous ISR aircraft capable of sensing, deciding, and acting in milliseconds, without relying on the cloud.\n\nWe’re looking for a Full Stack Engineer to help design and scale the web and backend systems powering our AI and autonomy platforms. You’ll build the real-time infrastructure that connects aircraft, AI agents, and mission control, with performance and reliability at the core.\n\n### **What you’ll do**\n- Build full-stack applications using Next.js, React, Node.js, and TypeScript.\n- Design scalable data models and APIs using MongoDB, PostgreSQL, and Redis.\n- Develop distributed workflows that manage multiple AI agents in real time.\n- Integrate internal tools and real-time telemetry pipelines.\n- Collaborate with autonomy, AI, and hardware teams to ensure seamless system interaction.\n\n### **What we’re looking for**\n- Strong background in Next.js, React, Node.js, and TypeScript.\n- Experience with MongoDB, PostgreSQL, and distributed systems.\n- Understanding of scalable architectures, caching, and data replication.\n- Familiarity with AI-assisted development tools (Cursor, Copilot).\n- Independent engineer comfortable operating in a high-autonomy environment.\n\n## **Why USAVX**\nUSAvionix builds autonomous systems that act faster and smarter than the threat. In this role, you’ll own one of our core technologies - shaping how autonomy is coordinated, deployed, and trusted in the field.\n",
    "seniority": "Mid"
   },
@@ -2580,5 +2600,5 @@
    "seniority": "Entry"
   }
  },
- "new_count": 62
+ "new_count": 63
 }
