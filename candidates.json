@@ -2192,6 +2192,25 @@
    "intro_email": null
   },
   {
+   "name": "Owen Peter Melton",
+   "school": "",
+   "score": null,
+   "confidence": "—",
+   "rubric": null,
+   "rec": "New",
+   "recKey": "new",
+   "roles": [
+    "Aerospace Mechanical Engineer"
+   ],
+   "categories": [],
+   "note": "New application — not yet reviewed.",
+   "email": "owenpmelton@gmail.com",
+   "linkedin": "https://www.linkedin.com/in/owen-melton-30a50a295/",
+   "about": "I am especially interested in designing mechanical subsystems and preparing ground tests for Delta. At LSU, I redesigned a shock-loaded camera mount that passed operational testing. For my robotics capstone, I analyzed 10 chassis load cases in ANSYS Mechanical and planned six tests to check the predictions. I expect to graduate in May 2027 and am available May 31. I am open to relocating to San Francisco.\n",
+   "summary": "Resume Evaluation Summary\n\n**Career Stage:** University student, mechanical engineering senior.\n\n**Estimated Experience:** ~2.5 years across roles and projects.\n\n**Skills:** SolidWorks, ANSYS FEA, mechanical design, structural analysis, instrumentation, machining and SQL.\n\n**Agency:** Redesigned a camera mount that passed operational testing and reduced rig failures.\n\n**Experience:** Hands-on design, analysis and testing through engineering technician and integration internship work.\n\n**Entrepreneurship:** Insufficient data.\n\n**Leadership:** Defined instrumentation and criteria for six planned capstone tests. People leadership is not established.\n\n**Teamwork:** Worked with Symbotic engineers and operations staff to investigate equipment behavior.\n\n**Overall Summary:** A mechanical engineering senior with practical design, analysis and testing experience. Her camera mount redesign produced a tested improvement, and her internship shows cross-functional problem-solving. Overall, strong technical initiative with emerging project ownership and limited evidence of formal leadership.\n\n**Fit for Fast-Moving Startup Teams:** Moderate.\n\n**Where she fits** Junior mechanical engineering roles involving CAD, FEA, prototyping and test planning.\n\n**Where she is weak** Limited evidence of team leadership, entrepreneurial ownership or independent end-to-end product delivery.",
+   "intro_email": null
+  },
+  {
    "name": "soma kohaya",
    "school": "",
    "score": null,
@@ -2551,7 +2570,7 @@
  },
  "roles": {
   "Mechanical Engineering Intern – Prototyping & Test Systems": 25,
-  "Aerospace Mechanical Engineer": 24,
+  "Aerospace Mechanical Engineer": 25,
   "Hardware / Embedded Systems Intern – AI Test & Integration": 12,
   "AI Engineer": 4,
   "Strategic Projects Intern": 6,
@@ -2569,7 +2588,7 @@
    "seniority": "Entry"
   },
   "Aerospace Mechanical Engineer": {
-   "count": 24,
+   "count": 25,
    "jd": "## Aerospace Mechanical Engineer – Airframe & Prototyping\n**Location:** San Francisco, CA – Onsite or Hybrid\n **Team:** Airframe & Mechanical Systems\n### About Us\nUSAvionix is building autonomous aircraft that actually operate in the real world. Our Delta platform moves through rapid prototype cycles, starting with electrically powered, ducted-fan aircraft. This work matters beyond a demo. It matters in mission contexts.\n### About The Role\nWe’re looking for an early-career Aerospace Mechanical Engineer to help design, build, test, and iterate airframes and mechanical subsystems.\n You don’t need prior aircraft experience. What we value most is **strong fundamentals, CAD ability, curiosity, and the drive to turn ideas into hardware that flies**.\nThis role is hands-on. You’ll be involved in CAD, prototyping, test setups, and flight support.\n### What You’ll Do\n- Design and iterate mechanical and airframe components for electrically powered autonomous aircraft\n- Create and maintain CAD models and assemblies\n- Build prototypes with 3D printing, composites, and basic machining\n- Support ground testing and flight test preparation\n- Build test rigs, fixtures, and simple tooling\n- Analyze test results and failures and apply learnings to next iterations\n- Collaborate with autonomy, avionics, and systems engineers\n### What You Should Have\n- Degree in Mechanical Engineering, Aerospace Engineering, or equivalent hands-on experience\n- Strong mechanical fundamentals and problem solving\n- Experience or comfort with CAD (SolidWorks, Fusion 360, or similar)\n- Passion for building and testing real hardware\n- Ability to learn airframe and flight concepts quickly\n- A bias toward action in a fast prototype environment\nYou don’t need previous aircraft or airframe experience. If you can learn fast and ship parts that work, you’ll thrive here.\n### Nice to Have\n- UAV, RC, aerospace, or flight project experience\n- Experience with 3D printing, composites, CNC\n- Exposure to structural analysis or basic FEA\n- Test rig or flight test support experience\n### Who You Are\nYou are a doer. You turn CAD into parts. You learn by building and testing. You are not afraid of failure, you learn from it. You want to grow into bigger technical ownership over time.\n### Why You’ll Love Working Here\n- Meaningful ownership early in your career\n- Tight loop from CAD to prototype to flight\n- Small, focused team with direct impact\n- Opportunity to work across mechanical systems, structures, and flight test\n\n",
    "seniority": "Mid"
   },
@@ -2619,5 +2638,5 @@
    "seniority": "Entry"
   }
  },
- "new_count": 64
+ "new_count": 65
 }
