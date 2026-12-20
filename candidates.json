@@ -1198,6 +1198,25 @@
    "intro_email": null
   },
   {
+   "name": "James Pilapil",
+   "school": "",
+   "score": null,
+   "confidence": "—",
+   "rubric": null,
+   "rec": "New",
+   "recKey": "new",
+   "roles": [
+    "Mechanical Engineering Intern – Prototyping & Test Systems"
+   ],
+   "categories": [],
+   "note": "New application — not yet reviewed.",
+   "email": "jamespilapil2006@gmail.com",
+   "linkedin": "https://www.linkedin.com/in/james-pilapil-208b323b9",
+   "about": "I am a junior studying Aerospace Engineering at Illinois Institute of Technology with a 3.85 GPA and an expected graduation date of May 2028. My experience includes SOLIDWORKS mechanical design, MATLAB engineering analysis, aerospace laboratory testing, thermal management, and manufacturing quality assurance. I am particularly interested in hands-on prototyping, hardware development, and testing. I am eager to contribute my engineering knowledge while gaining practical experience developing and validating aerospace systems. I am available for Summer 2027 and willing to relocate.\n",
+   "summary": "**Resume Evaluation Summary**\n\n**Career Stage:** University student, aerospace engineering junior.\n\n**Estimated Experience:** ~2 years of seasonal supervision; less than 1 year of engineering projects and quality assurance.\n\n**Skills:** Wind-tunnel testing, instrumentation, MATLAB, Python, thermal analysis and foundational SOLIDWORKS.\n\n**Agency:** Built an independent CAD portfolio and corrected a thread-model rebuild error.\n\n**Experience:** Hands-on testing and thermal analysis through university projects, with limited professional engineering experience.\n\n**Entrepreneurship:** Runs a resale operation, managing inspection, inventory and disposition.\n\n**Leadership:** Supervised student teams and delegated campus maintenance work; engineering leadership impact is not documented.\n\n**Teamwork:** Contributed to interdisciplinary projects and participated in NCAA basketball.\n\n**Overall Summary:** An aerospace engineering student with hands-on testing, analysis and early CAD experience. Independent portfolio work and a resale operation demonstrate self-direction, while student-team supervision provides early leadership exposure. Overall, promising initiative and technical foundations with emerging leadership skills.\n\n**Fit for Fast-Moving Startup Teams:** Moderate\n\n**Where she fits** Aerospace hardware or test engineering internships involving instrumentation, analysis and prototyping.\n\n**Where she is weak** Limited professional engineering experience, foundational CAD proficiency and no documented engineering project leadership.",
+   "intro_email": null
+  },
+  {
    "name": "Soumil Ganesh Iyer",
    "school": "",
    "score": null,
@@ -1541,6 +1560,25 @@
    "intro_email": null
   },
   {
+   "name": "Andrea Balloni",
+   "school": "",
+   "score": null,
+   "confidence": "—",
+   "rubric": null,
+   "rec": "New",
+   "recKey": "new",
+   "roles": [
+    "Strategic Projects Intern"
+   ],
+   "categories": [],
+   "note": "New application — not yet reviewed.",
+   "email": "andrea.balloni@outlook.com",
+   "linkedin": "https://www.linkedin.com/in/andrea-balloni",
+   "about": "",
+   "summary": "**Resume Evaluation Summary**\n\n**Career Stage:** University or early career\n\n**Estimated Experience:** ~1 year of internships, plus project work of unspecified duration\n\n**Skills:** Financial modelling, Python, SwiftUI, Firebase\n\n**Agency:** Built an app whose architecture was adopted by Endeavor and developed a paper-traded algorithmic system.\n\n**Experience:** Early technical experience across app development and algorithmic trading projects; production depth is unclear.\n\n**Entrepreneurship:** Shows a builder mindset through independent creation, though commercial ownership or risk-taking is not established.\n\n**Leadership:** Managed a 10-person university events team.\n\n**Teamwork:** Team management suggests collaboration; cross-functional experience is unclear.\n\n**Overall Summary:** The candidate combines internship experience with practical technical projects. Adoption of the app architecture is a notable outcome, while the paper-traded system shows applied interest in finance and programming. Leadership experience comes from managing a university events team. Overall, strong initiative with emerging technical and leadership experience.\n\n**Fit for Fast-Moving Startup Teams:** Moderate\n\n**Where she fits:** Junior technical or product-oriented roles requiring hands-on building and initiative.\n\n**Where she is weak:** Limited evidence of sustained production experience, commercial ownership, or cross-functional delivery.",
+   "intro_email": null
+  },
+  {
    "name": "Hemant Baghel",
    "school": "",
    "score": null,
@@ -1711,6 +1749,25 @@
    "linkedin": "www.linkedin.com/in/chirag-biswas",
    "about": "",
    "summary": "**Resume Evaluation Summary**\n\n**Career Stage:** University student, BS expected May 2027.\n\n**Estimated Experience:** ~2 years of overlapping internships and teaching.\n\n**Skills:** C++, Python, CUDA, GPU computing, compiler optimization, distributed systems, quantitative research and machine learning.\n\n**Agency:** Built a neural network library from scratch and delivered measurable performance improvements during internships.\n\n**Experience:** Strong technical depth in GPU simulation, compiler tooling and quantitative backtesting.\n\n**Entrepreneurship:** Created independent technical projects; no evidence of commercial ventures or business ownership.\n\n**Leadership:** Led weekly recitations for 40 students; people management and project leadership are not evidenced.\n\n**Teamwork:** Teaching and office hours demonstrate communication skills; cross-functional collaboration is not detailed.\n\n**Overall Summary:** Chirag is a Duke undergraduate with substantial systems and quantitative engineering experience. Internship results include a 20–30x GPU simulation speedup and a 50% reduction in compile latency. Teaching adds evidence of communication, though commercial ownership and team leadership remain unproven. Overall, strong initiative and technical depth with emerging leadership skills.\n\n**Fit for Fast-Moving Startup Teams:** High\n\n**Where she fits** Technical contributor on performance-critical infrastructure, GPU computing or quantitative products.\n\n**Where she is weak** Limited evidence of production ownership, commercial execution or team management.",
+   "intro_email": null
+  },
+  {
+   "name": "Sean Doherty",
+   "school": "",
+   "score": null,
+   "confidence": "—",
+   "rubric": null,
+   "rec": "New",
+   "recKey": "new",
+   "roles": [
+    "Hardware Engineer"
+   ],
+   "categories": [],
+   "note": "New application — not yet reviewed.",
+   "email": "seandohertyphotos@gmail.com",
+   "linkedin": "https://github.com/seankd3",
+   "about": "I built off-grid camera systems to cover early Starship testing for NASASpaceFlight. I fabricated mounts and brought power, networking and remote triggering together at the launch site. I later joined SpaceX to build and test the wiring harnesses on Starship itself.\n\nI’m also a photographer who builds his own software. In Azimuth I built local image search in Rust using a SigLIP2 text encoder and ONNX Runtime. I’d like to work where the software, camera and aircraft have to come together, and where I can follow a bad frame all the way back to a loose connector or a timing problem.\n\nExamples of my work at Starbase are at https://seankennethdoherty.com/aerospace/\n",
+   "summary": "**Resume Evaluation Summary**\n\n**Career Stage:** Early-career engineer\n\n**Estimated Experience:** ~3–4 years professionally, plus five years of student robotics\n\n**Skills:** Factory software, Python, Rust, TypeScript, avionics testing, robotics and Linux\n\n**Agency:** Built a factory ERP, independently troubleshot production systems and created a local photo-search tool.\n\n**Experience:** Hands-on manufacturing and software deployment, with documented workflow and database improvements.\n\n**Entrepreneurship:** Created internal tools and a personal search product; no company founding reported.\n\n**Leadership:** Led manual production, oversaw a manager and technicians, and served as student robotics lead engineer.\n\n**Teamwork:** Supported production users and helped junior technicians diagnose wiring faults.\n\n**Overall Summary:** Sean combines factory-floor operations with software development and avionics production experience. His ERP work and personal project show practical ownership and a bias toward building. His production leadership is recent, and longer-term management impact is not documented. Overall, strong initiative and practical technical breadth with emerging leadership skills.\n\n**Fit for Fast-Moving Startup Teams:** High\n\n**Where she fits** Forward-deployed engineering, factory automation and hardware-software integration.\n\n**Where she is weak** Limited documented software engineering and people management tenure; long-term outcomes remain unproven.",
    "intro_email": null
   },
   {
@@ -2569,21 +2626,22 @@
   ]
  },
  "roles": {
-  "Mechanical Engineering Intern – Prototyping & Test Systems": 25,
+  "Mechanical Engineering Intern – Prototyping & Test Systems": 26,
   "Aerospace Mechanical Engineer": 25,
   "Hardware / Embedded Systems Intern – AI Test & Integration": 12,
   "AI Engineer": 4,
-  "Strategic Projects Intern": 6,
+  "Strategic Projects Intern": 7,
   "Operations Intern": 8,
   "Computer Vision Engineer": 3,
   "Full Stack Engineer": 5,
   "Product Owner - Autonomy Systems": 2,
   "Product Manager - Autonomy Systems": 3,
+  "Hardware Engineer": 1,
   "Talent Intern – Recruiting & Administrative Support": 2
  },
  "role_info": {
   "Mechanical Engineering Intern – Prototyping & Test Systems": {
-   "count": 25,
+   "count": 26,
    "jd": "### Mechanical Engineering Intern – Prototyping & Test Systems\n**Location:** San Francisco, CA – Onsite or Hybrid\n **Team:** Airframe & Mechanical Systems\n### About Us\nUSAvionix is building autonomous aircraft designed to operate in real-world missions. Our Delta platform moves quickly through prototype cycles, combining autonomy, compute, and flight hardware. This work is hands-on, fast-moving, and focused on building systems that actually fly.\n### About The Role\nWe’re looking for a Mechanical Engineering Intern to support prototyping, test setups, and mechanical integration across the Delta platform.\nThis is a hands-on role. You will design, build, assemble, and iterate physical hardware used for testing and early flight development. You’ll work closely with engineers across autonomy, hardware, and avionics teams, helping turn concepts into real, testable systems.\nThis role is ideal for someone who learns by building and wants real exposure to aerospace-adjacent hardware development.\n### What You’ll Do\n- Design and build mechanical test rigs and fixtures\n- Create CAD models and assemblies for prototype hardware\n- Assemble and integrate mechanical components and housings\n- Support ground testing and test setup preparation\n- Iterate designs based on test results and feedback\n- Help keep prototype hardware organized, accessible, and testable\n### What You Should Have\n- Currently pursuing or recently completed a degree in Mechanical Engineering, Aerospace Engineering, or similar\n- Comfort with CAD tools such as SolidWorks or Fusion 360\n- Interest in hands-on prototyping and physical systems\n- Willingness to assemble, disassemble, and iterate hardware\n- Curiosity and a bias toward action\n### Nice to Have\n- Experience with 3D printing, light machining, or composites\n- Experience building mechanical fixtures or test setups\n- UAV, robotics, or hardware project experience\n### Who You Are\nYou like building real things. You care about how parts fit together and how systems are tested. You’re not afraid to get your hands dirty, learn quickly, and improve designs through iteration.\n### Why You’ll Love Working Here\n- Real ownership as an intern\n- Direct exposure to flight hardware and testing\n- Tight feedback loop from CAD to physical systems\n- Small team with meaningful impact\n\n",
    "seniority": "Entry"
   },
@@ -2603,7 +2661,7 @@
    "seniority": "Senior"
   },
   "Strategic Projects Intern": {
-   "count": 6,
+   "count": 7,
    "jd": "# Strategic Project Intern \n**Location:** San Francisco, CA - Onsite (Flexible)\n**Team:** USAvionix\n**Type:** Full-time\nUSAvionix is building a new generation of autonomous ISR aircraft capable of sensing, deciding, and acting in milliseconds without relying on the cloud.\nWe are looking for a Strategic Projects Intern to support leadership across internal initiatives, marketing coordination, and company projects.\nYou will work directly with the founders helping coordinate initiatives, organize information, and ensure projects remain on track.\nThis role combines project coordination, program support, marketing assistance, and administrative support in a fast-moving startup environment.\n\n### **What you’ll do**\n- Assist with project coordination and program support across company initiatives\n- Maintain project trackers and help ensure initiatives remain organized\n- Provide administrative support related to strategic projects and leadership activities\n- Help gather and organize information related to industry developments\n- Assist with preparation of presentations, reports, and communications\n- Support coordination of marketing initiatives, events, and outreach programs\n- Help organize documentation and materials across ongoing initiatives\n- Work with leadership on special projects and internal initiatives\n\n### **What we're looking for**\n- Current undergraduate student or recent graduate\n- Highly organized and detail-oriented\n- Strong communication and writing skills\n- Ability to manage multiple tasks and projects simultaneously\n- Comfortable supporting coordination and administrative tasks\n- Interest in startups, emerging technology, or aerospace\n- Proactive and comfortable working in a high-autonomy environment\n\n## **Why USAVX**\nUSAvionix builds autonomous systems that act faster and smarter than the threat. In this role, you’ll own one of our core technologies - shaping how autonomy is coordinated, deployed, and trusted in the field.\n\n",
    "seniority": "Entry"
   },
@@ -2632,11 +2690,16 @@
    "jd": "# Product Manager - Autonomy Systems\n**Location:** San Francisco, CA - Onsite (Flexible)\n**Team:** USAvionix\n**Type:** Full-time\n\nWe’re building a new generation of autonomous ISR aircraft capable of sensing, deciding, and acting in milliseconds, without relying on the cloud.\n\nYou’ll define and drive one of the most advanced autonomy products in development today, shaping how aircraft perceive, reason, and operate as a coordinated system.\n\n## What you’ll do\n- Define product strategy and roadmap across hardware, autonomy, and AI systems.\n- Translate mission and customer needs into technical requirements and milestones.\n- Partner with engineering to balance speed, feasibility, and product quality.\n- Lead planning and prioritization across the Delta (aircraft) and Phalanx (AI) programs.\n- Communicate progress, risks, and tradeoffs clearly across teams and leadership.\n- Work with design and operations to ensure the product experience is cohesive and scalable.\n\n## **What we’re looking for**\n- Proven ability to lead complex technical products from concept to deployment.\n- Strong organizational and communication skills.\n- Experience working across software and hardware disciplines.\n- Comfort translating between engineering detail and product goals.\n- Self-driven, adaptable, and comfortable working remotely.\n\n## **Nice to have**\n- Background in robotics, embedded systems, or AI products.\n- Familiarity with tools like Linear, Notion, or GitHub.\n- Experience in early-stage or R&D environments.\n\n## **Why USAVX**\nUSAvionix builds autonomous systems that act faster and smarter than the threat. In this role, you’ll own one of our core technologies - shaping how autonomy is coordinated, deployed, and trusted in the field.\n",
    "seniority": "Mid"
   },
+  "Hardware Engineer": {
+   "count": 1,
+   "jd": "# Hardware Engineer - Edge Computer Vision Systems\n**Location:** San Francisco, CA - Onsite (Flexible)\n**Team:** USAvionix\n**Type:** Full-time\n\nWe are building a new generation of autonomous ISR aircraft capable of sensing, deciding, and acting in milliseconds, entirely onboard and without the cloud.\n\nYour work will bring real-time computer vision to life, from sensor to sky, helping our aircraft perceive, track, and understand the world beneath them.\n\n### **What you’ll do**\n- Design and prototype embedded vision systems using Raspberry Pi, Jetson, or ARM-based platforms with CSI or MIPI camera interfaces.\n- Implement and optimize real-time computer vision pipelines (Python, OpenCV, TensorRT, ONNX) for detection, tracking, and data capture.\n- Debug hardware and firmware issues across cameras, sensors, connectors, and PCBs.\n- Work with the AI and autonomy teams to integrate perception systems into the onboard compute stack.\n### **What we’re looking for**\n- Hands-on experience with embedded systems, sensors, and low-level debugging.\n- Familiarity with image sensors, optics, and camera calibration.\n- Strong Python or C++ skills for pipeline development and optimization.\n- Ability to prototype fast, from breadboard to flight-ready hardware.\n\n### **Nice to have**\n- Experience with drones, ROS, PX4, or ArduPilot.\n- Familiarity with low-latency video streaming or real-time inference pipelines.\n- Experience with PCB design, thermal management, or field testing.\n\n## **Why USAVX**\nUSAvionix builds autonomous systems that act faster and smarter than the threat. In this role, you’ll own one of our core technologies - shaping how autonomy is coordinated, deployed, and trusted in the field.\n",
+   "seniority": "Senior"
+  },
   "Talent Intern – Recruiting & Administrative Support": {
    "count": 2,
    "jd": "### Talent Intern – Recruiting & Administrative Support\n**Location:** Tijuana, Mexico (Onsite or Hybrid)\n **Team:** Talent & Company Support\n### About Us\nUSAvionix is building autonomous aircraft designed to operate in real-world missions. We are an early-stage, hands-on team moving quickly across hardware, autonomy, and flight systems. As we grow, we’re building a strong pipeline of engineers and interns who want to work on real systems, not demos.\n### About The Role\nWe’re looking for a Talent Intern to support recruiting and light administrative work across the company.\nThis role is ideal for someone who enjoys working with people, staying organized, and helping teams move faster. You’ll work closely with the founding team to coordinate candidates, manage follow-ups, and keep recruiting efforts running smoothly.\nThis is not a corporate HR role. It’s a startup execution role focused on getting things done.\n### What You’ll Do\n- Coordinate candidates and internship applications\n- Review and organize incoming resumes\n- Schedule interviews and follow-ups\n- Communicate with candidates throughout the process\n- Support relationships with universities and internship programs\n- Assist with light administrative and coordination tasks as needed\n### What You Should Have\n- Currently pursuing or recently completed a degree in Psychology, Business, Human Resources, or a related field\n- Strong communication and organizational skills\n- Comfort working with multiple tasks and priorities\n- Interest in recruiting, people coordination, or startup operations\n- Reliability and attention to detail\n### Nice to Have\n- Prior experience in recruiting or HR internships\n- Experience working with spreadsheets, Airtable, or similar tools\n- Exposure to technical or engineering environments\n### Who You Are\nYou’re organized, proactive, and dependable. You like helping teams move faster and keeping things from falling through the cracks. You’re comfortable working closely with founders and adapting as priorities shift.\n### Why You’ll Love Working Here\n- Real responsibility and trust as an intern\n- Direct exposure to startup recruiting and growth\n- Opportunity to work closely with technical teams\n- Flexible scope that can grow with performance\n\n",
    "seniority": "Entry"
   }
  },
- "new_count": 65
+ "new_count": 68
 }
