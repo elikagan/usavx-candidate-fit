@@ -2287,6 +2287,25 @@
    "intro_email": null
   },
   {
+   "name": "Anjana Radha",
+   "school": "",
+   "score": null,
+   "confidence": "—",
+   "rubric": null,
+   "rec": "New",
+   "recKey": "new",
+   "roles": [
+    "Mechanical Engineering Intern – Prototyping & Test Systems"
+   ],
+   "categories": [],
+   "note": "New application — not yet reviewed.",
+   "email": "anjanaradha2028@u.northwestern.edu",
+   "linkedin": "linkedin.com/in/anjana-radha",
+   "about": "I am currently pursuing both my bachelor's and master's degrees in Mechanical Engineering at Northwestern University, with concentrations in design and aerospace, respectively. Through three engineering internships at Medtronic, I have gained hands-on experience designing test fixtures, developing measurement methods, integrating sensing hardware, and conducting verification testing. I have also developed closed-loop motor control systems and worked on mechanical design projects involving iterative prototyping and physical validation. I am particularly interested in USAvionix because of the opportunity to apply these skills to autonomous aircraft development, work directly with flight hardware, and contribute to a small engineering team. I am seeking a full-time internship for Summer 2027.\n",
+   "summary": "**Resume Evaluation Summary**\n\n**Career Stage:** University student in mechanical engineering, graduating in 2028.\n\n**Estimated Experience:** ~3 years of project and internship experience.\n\n**Skills:** Mechanical design, SOLIDWORKS, FEA, prototyping, device testing, Python and PyTorch.\n\n**Agency:** Self-taught SOLIDWORKS to design and print a capacitor for RF experiments.\n\n**Experience:** Three Medtronic internships spanning fixture design, electrical testing and medical-device validation.\n\n**Entrepreneurship:** Built a client-focused lift prototype on a $150 budget; no venture creation reported.\n\n**Leadership:** Managed a four-person prototype team, led a sterilization assessment and served as technology fraternity president.\n\n**Teamwork:** Collaborated with six or more specialists across R&D, manufacturing and testing.\n\n**Overall Summary:** Anjana combines medical-device internship experience with hands-on design and prototyping. Her self-directed learning and budget-constrained project work demonstrate initiative, while team and assessment leadership show emerging ownership. Overall, strong practical engineering capability with emerging leadership skills.\n\n**Fit for Fast-Moving Startup Teams:** High\n\n**Where she fits** Hands-on hardware or medtech internships involving prototyping, testing and cross-functional iteration.\n\n**Where she is weak** Limited evidence of full-time ownership, production-scale delivery or venture building.",
+   "intro_email": null
+  },
+  {
    "name": "soma kohaya",
    "school": "",
    "score": null,
@@ -2664,7 +2683,7 @@
   ]
  },
  "roles": {
-  "Mechanical Engineering Intern – Prototyping & Test Systems": 27,
+  "Mechanical Engineering Intern – Prototyping & Test Systems": 28,
   "Aerospace Mechanical Engineer": 26,
   "Hardware / Embedded Systems Intern – AI Test & Integration": 12,
   "AI Engineer": 4,
@@ -2679,7 +2698,7 @@
  },
  "role_info": {
   "Mechanical Engineering Intern – Prototyping & Test Systems": {
-   "count": 27,
+   "count": 28,
    "jd": "### Mechanical Engineering Intern – Prototyping & Test Systems\n**Location:** San Francisco, CA – Onsite or Hybrid\n **Team:** Airframe & Mechanical Systems\n### About Us\nUSAvionix is building autonomous aircraft designed to operate in real-world missions. Our Delta platform moves quickly through prototype cycles, combining autonomy, compute, and flight hardware. This work is hands-on, fast-moving, and focused on building systems that actually fly.\n### About The Role\nWe’re looking for a Mechanical Engineering Intern to support prototyping, test setups, and mechanical integration across the Delta platform.\nThis is a hands-on role. You will design, build, assemble, and iterate physical hardware used for testing and early flight development. You’ll work closely with engineers across autonomy, hardware, and avionics teams, helping turn concepts into real, testable systems.\nThis role is ideal for someone who learns by building and wants real exposure to aerospace-adjacent hardware development.\n### What You’ll Do\n- Design and build mechanical test rigs and fixtures\n- Create CAD models and assemblies for prototype hardware\n- Assemble and integrate mechanical components and housings\n- Support ground testing and test setup preparation\n- Iterate designs based on test results and feedback\n- Help keep prototype hardware organized, accessible, and testable\n### What You Should Have\n- Currently pursuing or recently completed a degree in Mechanical Engineering, Aerospace Engineering, or similar\n- Comfort with CAD tools such as SolidWorks or Fusion 360\n- Interest in hands-on prototyping and physical systems\n- Willingness to assemble, disassemble, and iterate hardware\n- Curiosity and a bias toward action\n### Nice to Have\n- Experience with 3D printing, light machining, or composites\n- Experience building mechanical fixtures or test setups\n- UAV, robotics, or hardware project experience\n### Who You Are\nYou like building real things. You care about how parts fit together and how systems are tested. You’re not afraid to get your hands dirty, learn quickly, and improve designs through iteration.\n### Why You’ll Love Working Here\n- Real ownership as an intern\n- Direct exposure to flight hardware and testing\n- Tight feedback loop from CAD to physical systems\n- Small team with meaningful impact\n\n",
    "seniority": "Entry"
   },
@@ -2739,5 +2758,5 @@
    "seniority": "Entry"
   }
  },
- "new_count": 70
+ "new_count": 71
 }
