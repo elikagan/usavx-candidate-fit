@@ -1905,6 +1905,25 @@
    "intro_email": null
   },
   {
+   "name": "Akimizu Sugiyama",
+   "school": "",
+   "score": null,
+   "confidence": "—",
+   "rubric": null,
+   "rec": "New",
+   "recKey": "new",
+   "roles": [
+    "Mechanical Engineering Intern – Prototyping & Test Systems"
+   ],
+   "categories": [],
+   "note": "New application — not yet reviewed.",
+   "email": "sugiyamaakimizu@gmail.com",
+   "linkedin": "https://www.linkedin.com/in/akimizu-sugiyama",
+   "about": "In Purdue’s MARS Lab, I designed a mold for a robotic fingertip sensor. The silicone had to fit over a resin-printed skeleton while leaving the tracking marks visible to a camera. I worked through at least six mold iterations and machined five components on a Haas VF-2 to refine fit and optical clarity. I’d like to bring that experience to building and testing airframe prototypes at USAvionix. I’m available from mid-May through July 2027 and can extend into August.\n",
+   "summary": "**Resume Evaluation Summary**\n\n**Career Stage:** University mechanical engineering student, expected graduation May 2028.\n\n**Estimated Experience:** Insufficient data.\n\n**Skills:** Robotics, machining, simulation, sensor fabrication, solar racing, and product design.\n\n**Agency:** Designed an award-winning rainproof bicycle seat, demonstrating initiative in product creation.\n\n**Experience:** Project and research experience spans several engineering domains; depth and duration are unclear.\n\n**Entrepreneurship:** Created an award-winning product concept; commercialization or business ownership is not established.\n\n**Leadership:** Leads students in sensor fabrication and instructs machine shop students.\n\n**Teamwork:** Works with and instructs other students; cross-functional collaboration is not established.\n\n**Overall Summary:** The candidate combines hands-on engineering projects with experience teaching and leading students. Her award-winning bicycle seat design suggests creative problem-solving and initiative. Overall, she shows promising technical breadth and emerging leadership, though experience depth is unclear.\n\n**Fit for Fast-Moving Startup Teams:** Moderate\n\n**Where she fits:** Hands-on prototyping, mechanical design, and student-level technical collaboration.\n\n**Where she is weak:** Professional experience, project duration, and commercialization experience are not established.",
+   "intro_email": null
+  },
+  {
    "name": "Ali Jaweed",
    "school": "",
    "score": null,
@@ -2721,7 +2740,7 @@
   ]
  },
  "roles": {
-  "Mechanical Engineering Intern – Prototyping & Test Systems": 30,
+  "Mechanical Engineering Intern – Prototyping & Test Systems": 31,
   "Aerospace Mechanical Engineer": 26,
   "Hardware / Embedded Systems Intern – AI Test & Integration": 12,
   "AI Engineer": 4,
@@ -2736,7 +2755,7 @@
  },
  "role_info": {
   "Mechanical Engineering Intern – Prototyping & Test Systems": {
-   "count": 30,
+   "count": 31,
    "jd": "### Mechanical Engineering Intern – Prototyping & Test Systems\n**Location:** San Francisco, CA – Onsite or Hybrid\n **Team:** Airframe & Mechanical Systems\n### About Us\nUSAvionix is building autonomous aircraft designed to operate in real-world missions. Our Delta platform moves quickly through prototype cycles, combining autonomy, compute, and flight hardware. This work is hands-on, fast-moving, and focused on building systems that actually fly.\n### About The Role\nWe’re looking for a Mechanical Engineering Intern to support prototyping, test setups, and mechanical integration across the Delta platform.\nThis is a hands-on role. You will design, build, assemble, and iterate physical hardware used for testing and early flight development. You’ll work closely with engineers across autonomy, hardware, and avionics teams, helping turn concepts into real, testable systems.\nThis role is ideal for someone who learns by building and wants real exposure to aerospace-adjacent hardware development.\n### What You’ll Do\n- Design and build mechanical test rigs and fixtures\n- Create CAD models and assemblies for prototype hardware\n- Assemble and integrate mechanical components and housings\n- Support ground testing and test setup preparation\n- Iterate designs based on test results and feedback\n- Help keep prototype hardware organized, accessible, and testable\n### What You Should Have\n- Currently pursuing or recently completed a degree in Mechanical Engineering, Aerospace Engineering, or similar\n- Comfort with CAD tools such as SolidWorks or Fusion 360\n- Interest in hands-on prototyping and physical systems\n- Willingness to assemble, disassemble, and iterate hardware\n- Curiosity and a bias toward action\n### Nice to Have\n- Experience with 3D printing, light machining, or composites\n- Experience building mechanical fixtures or test setups\n- UAV, robotics, or hardware project experience\n### Who You Are\nYou like building real things. You care about how parts fit together and how systems are tested. You’re not afraid to get your hands dirty, learn quickly, and improve designs through iteration.\n### Why You’ll Love Working Here\n- Real ownership as an intern\n- Direct exposure to flight hardware and testing\n- Tight feedback loop from CAD to physical systems\n- Small team with meaningful impact\n\n",
    "seniority": "Entry"
   },
@@ -2796,5 +2815,5 @@
    "seniority": "Entry"
   }
  },
- "new_count": 73
+ "new_count": 74
 }
