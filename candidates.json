@@ -2515,6 +2515,25 @@
    "intro_email": null
   },
   {
+   "name": "Alexander Vasilakis",
+   "school": "",
+   "score": null,
+   "confidence": "—",
+   "rubric": null,
+   "rec": "New",
+   "recKey": "new",
+   "roles": [
+    "Aerospace Mechanical Engineer"
+   ],
+   "categories": [],
+   "note": "New application — not yet reviewed.",
+   "email": "axvasilakis@gmail.com",
+   "linkedin": "linkedin.com/in/avasilakis",
+   "about": "",
+   "summary": "Resume Evaluation Summary\n\n**Career Stage:** University student\n\n**Estimated Experience:** Insufficient data.\n\n**Skills:** Aerodynamic simulation, fabrication, MATLAB solvers, mentoring, and project leadership.\n\n**Agency:** Organized a benefit concert that raised $4,000, demonstrating initiative and execution.\n\n**Experience:** Project-based aerospace work spans simulation, fabrication, and computational tools. Professional experience and technical depth are unclear.\n\n**Entrepreneurship:** Concert organization shows initiative and ownership; business creation or risk-taking is not evident.\n\n**Leadership:** Team-lead and mentoring experience indicates emerging people and project leadership.\n\n**Teamwork:** Team projects and mentoring suggest collaborative and interpersonal skills.\n\n**Overall Summary:** The candidate combines hands-on aerospace project work with team leadership and mentoring. Organizing a benefit concert that raised $4,000 is a concrete signal of initiative and execution. The resume extract does not establish experience duration or professional depth. Overall, the candidate shows strong initiative and practical technical breadth with emerging leadership skills.\n\n**Fit for Fast-Moving Startup Teams:** Moderate\n\n**Where she fits:** Technical project teams needing simulation, prototyping, and collaborative execution.\n\n**Where she is weak:** Professional experience, depth of technical ownership, and startup-specific experience are not established.",
+   "intro_email": null
+  },
+  {
    "name": "Haogen Huang",
    "school": "",
    "score": null,
@@ -2741,7 +2760,7 @@
  },
  "roles": {
   "Mechanical Engineering Intern – Prototyping & Test Systems": 31,
-  "Aerospace Mechanical Engineer": 26,
+  "Aerospace Mechanical Engineer": 27,
   "Hardware / Embedded Systems Intern – AI Test & Integration": 12,
   "AI Engineer": 4,
   "Strategic Projects Intern": 7,
@@ -2760,7 +2779,7 @@
    "seniority": "Entry"
   },
   "Aerospace Mechanical Engineer": {
-   "count": 26,
+   "count": 27,
    "jd": "## Aerospace Mechanical Engineer – Airframe & Prototyping\n**Location:** San Francisco, CA – Onsite or Hybrid\n **Team:** Airframe & Mechanical Systems\n### About Us\nUSAvionix is building autonomous aircraft that actually operate in the real world. Our Delta platform moves through rapid prototype cycles, starting with electrically powered, ducted-fan aircraft. This work matters beyond a demo. It matters in mission contexts.\n### About The Role\nWe’re looking for an early-career Aerospace Mechanical Engineer to help design, build, test, and iterate airframes and mechanical subsystems.\n You don’t need prior aircraft experience. What we value most is **strong fundamentals, CAD ability, curiosity, and the drive to turn ideas into hardware that flies**.\nThis role is hands-on. You’ll be involved in CAD, prototyping, test setups, and flight support.\n### What You’ll Do\n- Design and iterate mechanical and airframe components for electrically powered autonomous aircraft\n- Create and maintain CAD models and assemblies\n- Build prototypes with 3D printing, composites, and basic machining\n- Support ground testing and flight test preparation\n- Build test rigs, fixtures, and simple tooling\n- Analyze test results and failures and apply learnings to next iterations\n- Collaborate with autonomy, avionics, and systems engineers\n### What You Should Have\n- Degree in Mechanical Engineering, Aerospace Engineering, or equivalent hands-on experience\n- Strong mechanical fundamentals and problem solving\n- Experience or comfort with CAD (SolidWorks, Fusion 360, or similar)\n- Passion for building and testing real hardware\n- Ability to learn airframe and flight concepts quickly\n- A bias toward action in a fast prototype environment\nYou don’t need previous aircraft or airframe experience. If you can learn fast and ship parts that work, you’ll thrive here.\n### Nice to Have\n- UAV, RC, aerospace, or flight project experience\n- Experience with 3D printing, composites, CNC\n- Exposure to structural analysis or basic FEA\n- Test rig or flight test support experience\n### Who You Are\nYou are a doer. You turn CAD into parts. You learn by building and testing. You are not afraid of failure, you learn from it. You want to grow into bigger technical ownership over time.\n### Why You’ll Love Working Here\n- Meaningful ownership early in your career\n- Tight loop from CAD to prototype to flight\n- Small, focused team with direct impact\n- Opportunity to work across mechanical systems, structures, and flight test\n\n",
    "seniority": "Mid"
   },
@@ -2815,5 +2834,5 @@
    "seniority": "Entry"
   }
  },
- "new_count": 74
+ "new_count": 75
 }
