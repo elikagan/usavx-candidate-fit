@@ -1217,6 +1217,25 @@
    "intro_email": null
   },
   {
+   "name": "Rishi Shah",
+   "school": "",
+   "score": null,
+   "confidence": "—",
+   "rubric": null,
+   "rec": "New",
+   "recKey": "new",
+   "roles": [
+    "Mechanical Engineering Intern – Prototyping & Test Systems"
+   ],
+   "categories": [],
+   "note": "New application — not yet reviewed.",
+   "email": "rishishah.021007@gmail.com",
+   "linkedin": "https://www.linkedin.com/in/rishi-shah-aa1005305",
+   "about": "I’m applying for Summer 2027. I’m interested in how USAvionix uses rapid prototype cycles to integrate and test flight hardware on Delta. On UF Aerogator, I modeled and assembled components in Fusion 360 for a cargo aircraft and investigated unexpected ANSYS results by checking the airfoil orientation and analysis setup. On Gator BattleBots, I use SolidWorks to package electronics and a motor into a chassis design. I’d like to bring that combination of CAD and troubleshooting to building test fixtures and supporting ground tests in San Francisco.\n",
+   "summary": "**Resume Evaluation Summary**\n\n**Career Stage:** University student in mechanical engineering, graduating in 2029.\n\n**Estimated Experience:** ~1.5 years across overlapping paid and project roles.\n\n**Skills:** Mechanical design, SolidWorks, Fusion 360, ANSYS, aerodynamic analysis, 3D printing, CNC machining, MATLAB and Python.\n\n**Agency:** Investigated unexpected aerodynamic results and independently designed a structural reinforcement.\n\n**Experience:** Hands-on aircraft, robotics and client design work; commercial fabrication review is ongoing.\n\n**Entrepreneurship:** Contract design and an independent project show ownership, though there is no evidence of founding a venture.\n\n**Leadership:** Led activities for 50+ campers and earned a Best New Leader award; engineering leadership is not established.\n\n**Teamwork:** Presented aircraft findings to an executive board and incorporated client feedback into design iterations.\n\n**Overall Summary:** A mechanical engineering student with hands-on aircraft, robotics and client design experience. Investigating analysis anomalies and iterating on a coupling design demonstrate practical initiative. Leadership is evident in camp work, though completed commercial delivery and engineering leadership are not yet established. Overall, strong early initiative and practical design skills with emerging technical depth and leadership.\n\n**Fit for Fast-Moving Startup Teams:** Moderate\n\n**Where she fits** Junior mechanical design or prototyping roles with mentorship and rapid iteration.\n\n**Where she is weak** Limited evidence of production delivery, independent technical leadership or extensive industry experience.",
+   "intro_email": null
+  },
+  {
    "name": "Soumil Ganesh Iyer",
    "school": "",
    "score": null,
@@ -2759,7 +2778,7 @@
   ]
  },
  "roles": {
-  "Mechanical Engineering Intern – Prototyping & Test Systems": 31,
+  "Mechanical Engineering Intern – Prototyping & Test Systems": 32,
   "Aerospace Mechanical Engineer": 27,
   "Hardware / Embedded Systems Intern – AI Test & Integration": 12,
   "AI Engineer": 4,
@@ -2774,7 +2793,7 @@
  },
  "role_info": {
   "Mechanical Engineering Intern – Prototyping & Test Systems": {
-   "count": 31,
+   "count": 32,
    "jd": "### Mechanical Engineering Intern – Prototyping & Test Systems\n**Location:** San Francisco, CA – Onsite or Hybrid\n **Team:** Airframe & Mechanical Systems\n### About Us\nUSAvionix is building autonomous aircraft designed to operate in real-world missions. Our Delta platform moves quickly through prototype cycles, combining autonomy, compute, and flight hardware. This work is hands-on, fast-moving, and focused on building systems that actually fly.\n### About The Role\nWe’re looking for a Mechanical Engineering Intern to support prototyping, test setups, and mechanical integration across the Delta platform.\nThis is a hands-on role. You will design, build, assemble, and iterate physical hardware used for testing and early flight development. You’ll work closely with engineers across autonomy, hardware, and avionics teams, helping turn concepts into real, testable systems.\nThis role is ideal for someone who learns by building and wants real exposure to aerospace-adjacent hardware development.\n### What You’ll Do\n- Design and build mechanical test rigs and fixtures\n- Create CAD models and assemblies for prototype hardware\n- Assemble and integrate mechanical components and housings\n- Support ground testing and test setup preparation\n- Iterate designs based on test results and feedback\n- Help keep prototype hardware organized, accessible, and testable\n### What You Should Have\n- Currently pursuing or recently completed a degree in Mechanical Engineering, Aerospace Engineering, or similar\n- Comfort with CAD tools such as SolidWorks or Fusion 360\n- Interest in hands-on prototyping and physical systems\n- Willingness to assemble, disassemble, and iterate hardware\n- Curiosity and a bias toward action\n### Nice to Have\n- Experience with 3D printing, light machining, or composites\n- Experience building mechanical fixtures or test setups\n- UAV, robotics, or hardware project experience\n### Who You Are\nYou like building real things. You care about how parts fit together and how systems are tested. You’re not afraid to get your hands dirty, learn quickly, and improve designs through iteration.\n### Why You’ll Love Working Here\n- Real ownership as an intern\n- Direct exposure to flight hardware and testing\n- Tight feedback loop from CAD to physical systems\n- Small team with meaningful impact\n\n",
    "seniority": "Entry"
   },
@@ -2834,5 +2853,5 @@
    "seniority": "Entry"
   }
  },
- "new_count": 75
+ "new_count": 76
 }
