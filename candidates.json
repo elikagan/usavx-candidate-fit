@@ -2287,6 +2287,25 @@
    "intro_email": null
   },
   {
+   "name": "Alexander Saldana",
+   "school": "",
+   "score": null,
+   "confidence": "—",
+   "rubric": null,
+   "rec": "New",
+   "recKey": "new",
+   "roles": [
+    "Mechanical Engineering Intern – Prototyping & Test Systems"
+   ],
+   "categories": [],
+   "note": "New application — not yet reviewed.",
+   "email": "axsa0550@gmail.com",
+   "linkedin": "https://www.linkedin.com/in/alexsaldana5/",
+   "about": "I’m passionate about the things I do, cooking included. In fact, I’m making tacos de lengua y cachete for my family for New Year’s 😋\n\nWhether I’m cooking for my family, designing and fabricating parts, or leading a team, I take a lot of pride in the work I do. One of my favorite parts of leading testing at ASCEND Texas has been getting out in the field with my team and seeing how something we spent weeks designing and building actually performs. Even when things don’t go as planned, I enjoy figuring out why and what we can do differently the next time around.\n\nPrototyping and testing are my bread and butter. They’re what I want to continue pursuing throughout my engineering career and I’d love the opportunity to do that at USAvionix.\n",
+   "summary": "**Resume Evaluation Summary**\n\n**Career Stage:** University student in mechanical engineering, graduating December 2028.\n\n**Estimated Experience:** ~2 years of project and co-op experience, plus a 2023 UAV project.\n\n**Skills:** Mechanical design, SolidWorks, reliability analysis, hardware integration, testing, Python.\n\n**Agency:** Co-founded an engineering organization and independently built a project spanning machining, electronics, and firmware.\n\n**Experience:** Two UPS reliability co-ops, including corrosion analysis associated with over $1 million in projected savings. A 2027 robotics co-op is planned, not completed.\n\n**Entrepreneurship:** Co-founded a 35+ member engineering organization; no commercial venture experience shown.\n\n**Leadership:** Manages the organization and led a six-person autonomous vehicle testing team.\n\n**Teamwork:** Integrated mechanical, electrical, and avionics systems across team projects.\n\n**Overall Summary:** The candidate brings hands-on reliability, design, and hardware testing experience alongside evidence of organizational ownership. UPS work shows quantified engineering impact, while student projects demonstrate technical leadership. Overall, strong initiative and practical hardware depth for an early-career candidate, with limited commercial product delivery experience.\n\n**Fit for Fast-Moving Startup Teams:** High\n\n**Where she fits** Hands-on hardware, robotics integration, testing, and reliability roles with room for ownership.\n\n**Where she is weak** Limited professional tenure and no demonstrated commercial product launch.",
+   "intro_email": null
+  },
+  {
    "name": "Brian Stock",
    "school": "",
    "score": null,
@@ -2778,7 +2797,7 @@
   ]
  },
  "roles": {
-  "Mechanical Engineering Intern – Prototyping & Test Systems": 32,
+  "Mechanical Engineering Intern – Prototyping & Test Systems": 33,
   "Aerospace Mechanical Engineer": 27,
   "Hardware / Embedded Systems Intern – AI Test & Integration": 12,
   "AI Engineer": 4,
@@ -2793,7 +2812,7 @@
  },
  "role_info": {
   "Mechanical Engineering Intern – Prototyping & Test Systems": {
-   "count": 32,
+   "count": 33,
    "jd": "### Mechanical Engineering Intern – Prototyping & Test Systems\n**Location:** San Francisco, CA – Onsite or Hybrid\n **Team:** Airframe & Mechanical Systems\n### About Us\nUSAvionix is building autonomous aircraft designed to operate in real-world missions. Our Delta platform moves quickly through prototype cycles, combining autonomy, compute, and flight hardware. This work is hands-on, fast-moving, and focused on building systems that actually fly.\n### About The Role\nWe’re looking for a Mechanical Engineering Intern to support prototyping, test setups, and mechanical integration across the Delta platform.\nThis is a hands-on role. You will design, build, assemble, and iterate physical hardware used for testing and early flight development. You’ll work closely with engineers across autonomy, hardware, and avionics teams, helping turn concepts into real, testable systems.\nThis role is ideal for someone who learns by building and wants real exposure to aerospace-adjacent hardware development.\n### What You’ll Do\n- Design and build mechanical test rigs and fixtures\n- Create CAD models and assemblies for prototype hardware\n- Assemble and integrate mechanical components and housings\n- Support ground testing and test setup preparation\n- Iterate designs based on test results and feedback\n- Help keep prototype hardware organized, accessible, and testable\n### What You Should Have\n- Currently pursuing or recently completed a degree in Mechanical Engineering, Aerospace Engineering, or similar\n- Comfort with CAD tools such as SolidWorks or Fusion 360\n- Interest in hands-on prototyping and physical systems\n- Willingness to assemble, disassemble, and iterate hardware\n- Curiosity and a bias toward action\n### Nice to Have\n- Experience with 3D printing, light machining, or composites\n- Experience building mechanical fixtures or test setups\n- UAV, robotics, or hardware project experience\n### Who You Are\nYou like building real things. You care about how parts fit together and how systems are tested. You’re not afraid to get your hands dirty, learn quickly, and improve designs through iteration.\n### Why You’ll Love Working Here\n- Real ownership as an intern\n- Direct exposure to flight hardware and testing\n- Tight feedback loop from CAD to physical systems\n- Small team with meaningful impact\n\n",
    "seniority": "Entry"
   },
@@ -2853,5 +2872,5 @@
    "seniority": "Entry"
   }
  },
- "new_count": 76
+ "new_count": 77
 }
