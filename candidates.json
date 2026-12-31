@@ -1351,6 +1351,25 @@
    "intro_email": null
   },
   {
+   "name": "Traejon Turner-Smith",
+   "school": "",
+   "score": null,
+   "confidence": "—",
+   "rubric": null,
+   "rec": "New",
+   "recKey": "new",
+   "roles": [
+    "Mechanical Engineering Intern – Prototyping & Test Systems"
+   ],
+   "categories": [],
+   "note": "New application — not yet reviewed.",
+   "email": "turnersmithtraejon@gmail.com",
+   "linkedin": "http://www.linkedin.com/in/traé-jon-turner-smith-a592a734b",
+   "about": "Here's my online portfolio link: https://sites.google.com/view/traejonturnersmith/home?authuser=1\n",
+   "summary": "**Resume Evaluation Summary**\n\n**Career Stage:** University engineering physics student.\n\n**Estimated Experience:** ~1.5 years of overlapping professional and project experience.\n\n**Skills:** Fabrication, prototyping, precision positioning systems, robotics, and student training.\n\n**Agency:** Built an independent robotic telescope rover and helped create student organizations.\n\n**Experience:** Hands-on technical experience in fabrication and prototyping; depth beyond the listed projects is unclear.\n\n**Entrepreneurship:** Founded and co-founded student organizations, showing initiative and ownership.\n\n**Leadership:** Trains students and has helped establish organizations; measurable leadership impact is unclear.\n\n**Teamwork:** Coordinated with subcontractor teams and worked with fellow students.\n\n**Overall Summary:** The candidate combines engineering physics studies with hands-on prototyping and robotics experience. Independent project work and organization-building suggest a willingness to take initiative. Overall, strong initiative and practical technical skills with emerging leadership experience.\n\n**Fit for Fast-Moving Startup Teams:** High\n\n**Where she fits:** Hands-on prototyping and early-stage technical projects requiring initiative.\n\n**Where she is weak:** Limited demonstrated professional tenure and unclear scope of leadership impact.",
+   "intro_email": null
+  },
+  {
    "name": "Justin Diaz",
    "school": "",
    "score": null,
@@ -2096,6 +2115,26 @@
    "intro_email": null
   },
   {
+   "name": "Justin Oh",
+   "school": "",
+   "score": null,
+   "confidence": "—",
+   "rubric": null,
+   "rec": "New",
+   "recKey": "new",
+   "roles": [
+    "Mechanical Engineering Intern – Prototyping & Test Systems",
+    "Hardware / Embedded Systems Intern – AI Test & Integration"
+   ],
+   "categories": [],
+   "note": "New application — not yet reviewed.",
+   "email": "justinohyj@gmail.com",
+   "linkedin": "https://www.linkedin.com/in/justin-oh152/",
+   "about": "At Ciena I designed the cam mechanism that brought a heat sink into an optical module tester. I checked the design in Creo Simulate and added Raspberry Pi fan control to address noise. On a student tricycle project I designed fixtures for a seat that had to adjust while supporting the rider over bumps. I would like to help the Delta team build ground test setups that make a hardware change easy to check before the next flight. I expect to graduate in May 2027 and am available May 20 through August 30. I plan to use post-completion OPT, subject to approval, and will need future employer sponsorship.\n",
+   "summary": "**Resume Evaluation Summary**\n\n**Career Stage:** University student, B.S. in Mechanical Engineering expected May 2027.\n\n**Estimated Experience:** ~5 years of project-based experience, including a summer internship.\n\n**Skills:** Mechanical design, CAD, FEA, prototyping, GD&T, mechatronics, Python, ROS 2 and UAV simulation.\n\n**Agency:** Founded a traffic optimization project and reduced sensor housing production costs by over 25%.\n\n**Experience:** Hands-on fixture design, manufacturing and UAV simulation, supported by one mechanical engineering internship.\n\n**Entrepreneurship:** Founded AITOS; commercial traction is not documented.\n\n**Leadership:** Coordinated robotics software and led testing for a team that qualified for the FIRST World Championship.\n\n**Teamwork:** Collaborated on tricycle manufacturing and coordinated drivetrain, suspension and cockpit interfaces.\n\n**Overall Summary:** Justin combines hands-on mechanical design with robotics and UAV simulation experience. Founding AITOS and reducing sensor housing costs demonstrate initiative and ownership. Professional experience and leadership outside student projects remain limited. Overall, strong initiative and technical breadth with emerging leadership skills.\n\n**Fit for Fast-Moving Startup Teams:** High\n\n**Where she fits** Hands-on prototyping, fixture design, hardware testing and interdisciplinary robotics teams.\n\n**Where she is weak** Limited professional tenure; commercial traction and people-management experience are not documented.",
+   "intro_email": null
+  },
+  {
    "name": "Steven Velasquez",
    "school": "",
    "score": null,
@@ -2591,6 +2630,25 @@
    "intro_email": null
   },
   {
+   "name": "William Cordell Griggs",
+   "school": "",
+   "score": null,
+   "confidence": "—",
+   "rubric": null,
+   "rec": "New",
+   "recKey": "new",
+   "roles": [
+    "Hardware / Embedded Systems Intern – AI Test & Integration"
+   ],
+   "categories": [],
+   "note": "New application — not yet reviewed.",
+   "email": "schoolcordell5@gmail.com",
+   "linkedin": "https://www.linkedin.com/in/cordell-griggs-763513294/",
+   "about": "",
+   "summary": "Resume Evaluation Summary\n\n**Career Stage:** Early-career physics graduate\n\n**Estimated Experience:** ~2.5 years of research experience\n\n**Skills:** Experimental physics, pulsed laser measurements, Python signal processing, sensitivity improvement, research communication\n\n**Agency:** Developed a measurement system and improved scanner sensitivity, demonstrating technical initiative.\n\n**Experience:** Hands-on research experience in measurement systems and signal analysis.\n\n**Entrepreneurship:** Built a measurement system; independent venture creation or commercial risk-taking is not evidenced.\n\n**Leadership:** Insufficient data.\n\n**Teamwork:** Insufficient data.\n\n**Overall Summary:** The candidate is a recent physics graduate with approximately 2.5 years of research experience. Her work spans measurement-system development, signal processing, and research presentations. Overall, she shows practical technical initiative, with leadership and collaboration experience not established by the available resume details.\n\n**Fit for Fast-Moving Startup Teams:** Moderate\n\n**Where she fits:** Early-career technical research or experimental development roles involving measurement and data analysis.\n\n**Where she is weak:** Leadership, teamwork, and commercial experience are not established.",
+   "intro_email": null
+  },
+  {
    "name": "Purujeet Kumar",
    "school": "",
    "score": null,
@@ -2797,9 +2855,9 @@
   ]
  },
  "roles": {
-  "Mechanical Engineering Intern – Prototyping & Test Systems": 33,
+  "Mechanical Engineering Intern – Prototyping & Test Systems": 35,
   "Aerospace Mechanical Engineer": 27,
-  "Hardware / Embedded Systems Intern – AI Test & Integration": 12,
+  "Hardware / Embedded Systems Intern – AI Test & Integration": 14,
   "AI Engineer": 4,
   "Strategic Projects Intern": 7,
   "Operations Intern": 8,
@@ -2812,7 +2870,7 @@
  },
  "role_info": {
   "Mechanical Engineering Intern – Prototyping & Test Systems": {
-   "count": 33,
+   "count": 35,
    "jd": "### Mechanical Engineering Intern – Prototyping & Test Systems\n**Location:** San Francisco, CA – Onsite or Hybrid\n **Team:** Airframe & Mechanical Systems\n### About Us\nUSAvionix is building autonomous aircraft designed to operate in real-world missions. Our Delta platform moves quickly through prototype cycles, combining autonomy, compute, and flight hardware. This work is hands-on, fast-moving, and focused on building systems that actually fly.\n### About The Role\nWe’re looking for a Mechanical Engineering Intern to support prototyping, test setups, and mechanical integration across the Delta platform.\nThis is a hands-on role. You will design, build, assemble, and iterate physical hardware used for testing and early flight development. You’ll work closely with engineers across autonomy, hardware, and avionics teams, helping turn concepts into real, testable systems.\nThis role is ideal for someone who learns by building and wants real exposure to aerospace-adjacent hardware development.\n### What You’ll Do\n- Design and build mechanical test rigs and fixtures\n- Create CAD models and assemblies for prototype hardware\n- Assemble and integrate mechanical components and housings\n- Support ground testing and test setup preparation\n- Iterate designs based on test results and feedback\n- Help keep prototype hardware organized, accessible, and testable\n### What You Should Have\n- Currently pursuing or recently completed a degree in Mechanical Engineering, Aerospace Engineering, or similar\n- Comfort with CAD tools such as SolidWorks or Fusion 360\n- Interest in hands-on prototyping and physical systems\n- Willingness to assemble, disassemble, and iterate hardware\n- Curiosity and a bias toward action\n### Nice to Have\n- Experience with 3D printing, light machining, or composites\n- Experience building mechanical fixtures or test setups\n- UAV, robotics, or hardware project experience\n### Who You Are\nYou like building real things. You care about how parts fit together and how systems are tested. You’re not afraid to get your hands dirty, learn quickly, and improve designs through iteration.\n### Why You’ll Love Working Here\n- Real ownership as an intern\n- Direct exposure to flight hardware and testing\n- Tight feedback loop from CAD to physical systems\n- Small team with meaningful impact\n\n",
    "seniority": "Entry"
   },
@@ -2822,7 +2880,7 @@
    "seniority": "Mid"
   },
   "Hardware / Embedded Systems Intern – AI Test & Integration": {
-   "count": 12,
+   "count": 14,
    "jd": "### Hardware / Embedded Systems Intern – AI Test & Integration\n**Location:** San Francisco, CA – Onsite or Hybrid\n **Team:** Autonomy, Hardware & AI Systems\n### About Us\nUSAvionix is building autonomous aircraft designed to operate in real-world missions. Our Delta platform combines autonomy, onboard compute, and high-speed flight hardware. We move quickly from idea to test to iteration, with a strong bias toward systems that actually work outside the lab.\n### About The Role\nWe’re looking for a Hardware or Embedded Systems Intern to support AI system bring-up, testing, and integration across the Delta platform.\nThis is a hands-on role focused on building and validating real systems. You will work with Raspberry Pi based platforms, cameras, and AI accelerators to help bring up test setups for Delta AI and Phalanx AI modules.\nYou will not be training models or building perception algorithms from scratch. You will be helping make sure the hardware and software stack runs reliably and is easy to test and iterate on.\n### What You’ll Do\n- Bring up and configure Raspberry Pi based systems\n- Integrate cameras and basic capture pipelines\n- Build and maintain AI test harnesses and bench setups\n- Support testing of Delta AI and Phalanx AI modules\n- Document setup steps, configurations, and test procedures\n- Assist in debugging basic integration and stability issues\n### What You Should Have\n- Currently pursuing or recently completed a degree in Electrical Engineering, Computer Engineering, Mechatronics, Robotics, or similar\n- Comfort working with Linux based systems\n- Experience or interest in embedded systems or robotics\n- Familiarity with Python or C++\n- Willingness to debug and learn through hands-on testing\n### Nice to Have\n- Experience with Raspberry Pi or similar SBCs\n- Camera or sensor integration experience\n- Exposure to robotics, autonomy, or AI systems\n- Experience with basic electronics and wiring\n### Who You Are\nYou like making systems work. You’re comfortable when things are half-built and messy. You enjoy bringing hardware and software together and learning by doing.\n### Why You’ll Love Working Here\n- Real exposure to AI and autonomous systems\n- Hands-on ownership of test and integration work\n- Tight feedback loop from bench testing to flight systems\n- Opportunity to grow into deeper technical ownership over time\n\n",
    "seniority": "Entry"
   },
@@ -2872,5 +2930,5 @@
    "seniority": "Entry"
   }
  },
- "new_count": 77
+ "new_count": 80
 }
