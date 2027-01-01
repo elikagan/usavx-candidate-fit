@@ -2306,6 +2306,25 @@
    "intro_email": null
   },
   {
+   "name": "Matthew Balsam Ashling",
+   "school": "",
+   "score": null,
+   "confidence": "—",
+   "rubric": null,
+   "rec": "New",
+   "recKey": "new",
+   "roles": [
+    "Strategic Projects Intern"
+   ],
+   "categories": [],
+   "note": "New application — not yet reviewed.",
+   "email": "MatthewBalsamAshling@gmail.com",
+   "linkedin": "https://www.linkedin.com/in/matthewbalsamashling",
+   "about": "I am an economics and machine learning student at College of San Mateo, looking for a full-time internship in spring or summer 2027. This fall I was a product and operations intern at GC AI, a legal AI startup. I also built the CRM my entire college now uses to manage about 200 employers and 300 students, from the first wireframes through launch, so I am used to keeping a project on track with many people involved. I am a US citizen, can work on site in San Francisco, and can start January 14, 2027. My phone number is (650) 232-9831.\n",
+   "summary": "**Resume Evaluation Summary**\n\n**Career Stage:** University student\n\n**Estimated Experience:** ~1.5 years of overlapping professional and project experience\n\n**Skills:** CRM development, product and pricing analysis, LLM fine-tuning, business creation\n\n**Agency:** Built and expanded a CRM and founded a service business.\n\n**Experience:** Early technical and analytical experience across CRM work, LLM fine-tuning, and product analysis; depth and outcomes are unclear.\n\n**Entrepreneurship:** Founded a service business, demonstrating ownership and initiative.\n\n**Leadership:** Founded a business, but evidence of leading people or measurable outcomes is limited.\n\n**Teamwork:** Insufficient data.\n\n**Overall Summary:** The candidate combines early technical and analytical experience with business-building initiative. CRM work and LLM fine-tuning suggest adaptability across product and technical tasks, though the scope and impact are unclear. Overall, strong initiative with emerging technical and leadership capabilities.\n\n**Fit for Fast-Moving Startup Teams:** Moderate\n\n**Where she fits** Early-stage roles combining CRM operations, product analysis, and hands-on technical projects.\n\n**Where she is weak** Limited evidence of technical depth, team leadership, collaboration, or measurable outcomes.",
+   "intro_email": null
+  },
+  {
    "name": "Jayden Bastien",
    "school": "",
    "score": null,
@@ -2878,7 +2897,7 @@
   "Aerospace Mechanical Engineer": 28,
   "Hardware / Embedded Systems Intern – AI Test & Integration": 14,
   "AI Engineer": 4,
-  "Strategic Projects Intern": 7,
+  "Strategic Projects Intern": 8,
   "Operations Intern": 8,
   "Computer Vision Engineer": 3,
   "Full Stack Engineer": 5,
@@ -2909,7 +2928,7 @@
    "seniority": "Senior"
   },
   "Strategic Projects Intern": {
-   "count": 7,
+   "count": 8,
    "jd": "# Strategic Project Intern \n**Location:** San Francisco, CA - Onsite (Flexible)\n**Team:** USAvionix\n**Type:** Full-time\nUSAvionix is building a new generation of autonomous ISR aircraft capable of sensing, deciding, and acting in milliseconds without relying on the cloud.\nWe are looking for a Strategic Projects Intern to support leadership across internal initiatives, marketing coordination, and company projects.\nYou will work directly with the founders helping coordinate initiatives, organize information, and ensure projects remain on track.\nThis role combines project coordination, program support, marketing assistance, and administrative support in a fast-moving startup environment.\n\n### **What you’ll do**\n- Assist with project coordination and program support across company initiatives\n- Maintain project trackers and help ensure initiatives remain organized\n- Provide administrative support related to strategic projects and leadership activities\n- Help gather and organize information related to industry developments\n- Assist with preparation of presentations, reports, and communications\n- Support coordination of marketing initiatives, events, and outreach programs\n- Help organize documentation and materials across ongoing initiatives\n- Work with leadership on special projects and internal initiatives\n\n### **What we're looking for**\n- Current undergraduate student or recent graduate\n- Highly organized and detail-oriented\n- Strong communication and writing skills\n- Ability to manage multiple tasks and projects simultaneously\n- Comfortable supporting coordination and administrative tasks\n- Interest in startups, emerging technology, or aerospace\n- Proactive and comfortable working in a high-autonomy environment\n\n## **Why USAVX**\nUSAvionix builds autonomous systems that act faster and smarter than the threat. In this role, you’ll own one of our core technologies - shaping how autonomy is coordinated, deployed, and trusted in the field.\n\n",
    "seniority": "Entry"
   },
@@ -2949,5 +2968,5 @@
    "seniority": "Entry"
   }
  },
- "new_count": 81
+ "new_count": 82
 }
